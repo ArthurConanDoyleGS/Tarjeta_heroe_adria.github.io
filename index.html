@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ca" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Lliga del Frontend — Tarja d’Adria</title>
+  <meta name="description" content="Tarja de Hèroe del Frontend amb CSS avançat i interacció dinàmica." />
+  <meta name="theme-color" content="#070913" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <a class="skip" href="#heroCard">Anar a la tarja</a>
+
+  <main class="stage">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand__sigil" aria-hidden="true">⚡</span>
+        <div class="brand__text">
+          <h1>La Lliga del Frontend</h1>
+          <p>Tarja oficial d’Adria Gibert</p>
+        </div>
+      </div>
+
+      <div class="controls" role="group" aria-label="Controles">
+        <button class="chip" id="toggleTheme" type="button" aria-pressed="false">
+          <span aria-hidden="true">🌗</span> Mode
+        </button>
+        <button class="chip" id="randomize" type="button">
+          <span aria-hidden="true">🎲</span> Re-rol
+        </button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card" id="heroCard" aria-label="Tarja de Hèroe">
+        <div class="badge badge--status">
+          <span class="badge__dot" aria-hidden="true"></span>
+          <span class="badge__text" id="status">Épic</span>
+        </div>
+        <div class="badge badge--class">
+          <span aria-hidden="true">🛠️</span> Rol: <strong id="className">Hechicero del Layout</strong>
+        </div>
+        <div class="badge badge--affinity">
+          <span aria-hidden="true">🔮</span> Afinidad: <strong id="affinity">Neó-Català</strong>
+        </div>
+
+        <div class="spark" aria-hidden="true"></div>
+        <div class="rune" aria-hidden="true"></div>
+
+        <div class="card__inner">
+          <div class="avatarWrap">
+            <div class="avatar" role="img" aria-label="Avatar d’Adria"></div>
+            <div class="scanline" aria-hidden="true"></div>
+          </div>
+
+          <div class="meta">
+            <div class="head">
+              <p class="kicker">ID // <span id="heroId">FRONT-ADRIA</span></p>
+              <div class="power">
+                <span class="power__label">Poder</span>
+                <span class="power__value" id="powerValue">S+</span>
+              </div>
+            </div>
+
+            <h2 class="hero-name" id="heroName">Adria Gibert</h2>
+            <p class="hero-role" id="heroRole">Domador de Flexbox i Mestre de Media Queries</p>
+
+            <div class="stats" aria-label="Estadístiques">
+              <div class="stat">
+                <span class="stat__label">CSS Avançat</span>
+                <span class="stat__value" id="energy">98%</span>
+                <span class="bar" aria-hidden="true"><span class="bar__fill" id="barEnergy"></span></span>
+              </div>
+              <div class="stat">
+                <span class="stat__label">Animacions</span>
+                <span class="stat__value" id="precision">A+</span>
+                <span class="bar" aria-hidden="true"><span class="bar__fill" id="barPrecision"></span></span>
+              </div>
+              <div class="stat">
+                <span class="stat__label">Rànquing</span>
+                <span class="stat__value" id="rank">Épic</span>
+                <span class="bar" aria-hidden="true"><span class="bar__fill" id="barRank"></span></span>
+              </div>
+            </div>
+
+            <div class="actions">
+              <button class="btn" id="actionBtn" type="button">
+                <span class="btn__icon" aria-hidden="true">✨</span>
+                Llegir missió
+              </button>
+              <button class="btn btn--ghost" id="allyBtn" type="button">
+                <span class="btn__icon" aria-hidden="true">🤝</span>
+                Aliar-se
+              </button>
+            </div>
+
+            <div class="mission" id="mission" aria-live="polite">
+              <div class="mission__title" id="missionTitle">Missió activa</div>
+              <div class="mission__body" id="missionBody">Crear dissenys responsius sense trencar el flux natural del document.</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="card__footer">
+          <span class="sig">Lliga del Frontend</span>
+          <span class="hash" id="hash">#ADRIA-CSS</span>
+        </footer>
+      </article>
+
+      <aside class="panel" aria-label="Panell de la Lliga">
+        <h3>Detalls de la Tarja</h3>
+        <p class="panel__p">Animacions suaus, posicionament avançat i estètica coherent amb identitat pròpia.</p>
+        <div class="panel__box" role="list">
+          <div class="panel__row" role="listitem">
+            <span>Estat</span><strong id="panelStatus">Épic</strong>
+          </div>
+          <div class="panel__row" role="listitem">
+            <span>Classe</span><strong id="panelClass">Hechicero del Layout</strong>
+          </div>
+          <div class="panel__row" role="listitem">
+            <span>Afinidad</span><strong id="panelAffinity">Neó-Català</strong>
+          </div>
+        </div>
+        <div class="panel__tips">
+          <div class="tip">
+            <span class="tip__icon" aria-hidden="true">🎯</span>
+            <div>
+              <strong>RA2 Complert</strong>
+              <p>Posicionament, pseudo-elements, animacions suaus.</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
